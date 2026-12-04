@@ -1,0 +1,464 @@
+<!doctype html>
+<!-- kind: place (cafe) · page-type place · site-kind other
+     deal: client brand colours (#712d2d wine, #fdf5e4 cream) from the Mona style guide; Rubik display + Heebo text (web stand-ins for Placebo / Narkis Block)
+     nav-split · footer-columns · rhythm surface-pairs · buttons solid · mark: the client's own logo
+     offer: trio · evenings: bleed + strip · type moment: address · moment: picture-develops on the bleed -->
+<html lang="he" dir="rtl" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>קפה מונה | בית קפה בקריית שמונה</title>
+<meta name="description" content="קפה מונה הוא בית קפה קהילתי בקריית שמונה: קפה, בר ומוזיקה, ולצידם אירועים ומסיבות. נפתחים בקרוב.">
+<meta name="site-kind" content="other"><meta name="page-type" content="place"><meta name="page-kind" content="place">
+<meta name="theme-color" content="#712d2d">
+<link rel="canonical" href="https://monak8.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="קפה מונה">
+<meta property="og:title" content="קפה מונה | בית קפה בקריית שמונה">
+<meta property="og:description" content="קפה, בר ומוזיקה בלב קריית שמונה. נפתחים בקרוב.">
+<meta property="og:url" content="https://monak8.com/">
+<meta property="og:image" content="https://monak8.com/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="brand/symbol.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/bar-800.jpg" imagesrcset="img/bar-800.jpg 800w, img/bar-1600.jpg 1350w" imagesizes="(max-width:767px) 100vw, 40vw">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"קפה מונה","url":"https://monak8.com/","image":"https://monak8.com/share.jpg","description":"בית קפה קהילתי בקריית שמונה: קפה, בר ומוזיקה.","address":{"@type":"PostalAddress","streetAddress":"כיכר חרמון","addressLocality":"קריית שמונה","addressCountry":"IL"},"parentOrganization":{"@type":"NGO","name":"עמותת מרכזה צפון - קריית שמונה"}}
+</script>
+<style>
+:root{
+  /* brand: the two colours of the Mona style guide, and nothing else */
+  --bg:#fdf5e4; --wine:#712d2d;
+  --ink:#712d2d; --muted:rgba(113,45,45,.78); --surface:rgba(113,45,45,.06); --wine-deep:#5e2525;
+  --on-wine:#fdf5e4; --on-wine-muted:rgba(253,245,228,.82); --line:rgba(113,45,45,.22);
+  --font-display:"Rubik",system-ui,sans-serif; --font-text:"Heebo",system-ui,sans-serif;
+  --wrap:1200px; --gutter:24px; --pad:clamp(20px,5vw,120px);
+  --nav:72px; --ease:cubic-bezier(.2,.7,.2,1);
+  --t-h1:clamp(40px,5.6vw,80px); --t-h2:clamp(30px,3.4vw,48px); --t-lead:clamp(18px,1.5vw,21px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--font-text);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--font-display);font-weight:500;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:var(--t-h1);line-height:1.04}
+h2{font-size:var(--t-h2);line-height:1.1}
+h3{font-size:22px;line-height:1.3}
+p{margin:0}
+.wrap{width:100%;max-width:calc(var(--wrap) + 2*var(--pad));margin-inline:auto;padding-inline:var(--pad)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gutter)}
+.skip{position:absolute;inset-inline-start:16px;top:-60px;z-index:100;background:var(--wine);color:var(--on-wine);padding:12px 18px;text-decoration:none;font-weight:500}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+.band :focus-visible{outline-color:var(--on-wine)}
+
+/* links: drawn underline */
+.link{text-decoration:none;background:linear-gradient(currentColor,currentColor) no-repeat 100% 100%/0 1.5px;transition:background-size .35s var(--ease);padding-bottom:2px}
+.link:hover{background-size:100% 1.5px}
+.link--rest{background-size:100% 1px}
+.link--rest:hover{background-size:100% 2px}
+.arrow{display:inline-flex;align-items:center;gap:8px;font-weight:500;text-decoration:none}
+.arrow svg{width:14px;height:14px;transition:transform .3s var(--ease)}
+.arrow:hover svg{transform:translateX(-3px)}
+
+/* buttons */
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;font:500 17px/1 var(--font-text);text-decoration:none;border:1.5px solid var(--wine);background:var(--wine);color:var(--on-wine);cursor:pointer;transition:transform .2s var(--ease),background-color .2s,color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);background:var(--wine-deep);box-shadow:0 6px 0 -2px rgba(113,45,45,.25)}
+.btn:active{transform:translateY(0) scale(.98);box-shadow:none}
+.btn--ghost{background:transparent;color:var(--wine)}
+.btn--ghost:hover{background:var(--wine);color:var(--on-wine)}
+.btn--inv{background:var(--on-wine);color:var(--wine);border-color:var(--on-wine)}
+.btn--inv:hover{background:#fff;box-shadow:0 6px 0 -2px rgba(0,0,0,.25)}
+.btn svg{width:16px;height:16px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav__bar{display:flex;align-items:center;gap:32px;height:var(--nav)}
+.nav__logo{display:block;flex:none}
+.nav__logo img{height:30px;width:auto}
+.nav__links{display:flex;gap:28px;margin-inline-start:auto}
+.nav__links a{font-weight:500;font-size:16px;padding-block:12px}
+.nav__toggle{display:none;margin-inline-start:auto;width:48px;height:48px;border:0;background:none;color:var(--ink);cursor:pointer;padding:0;align-items:center;justify-content:center}
+.nav__toggle svg{width:22px;height:22px}
+.menu{display:none}
+
+/* hero: split, the café itself */
+.hero{height:calc(100svh - var(--nav));min-height:600px;padding-block:clamp(24px,4vh,40px)}
+.hero .wrap{height:100%}
+.hero .grid{height:100%;align-items:stretch}
+.hero__text{grid-column:1/span 5;display:flex;flex-direction:column;justify-content:center;gap:24px;padding-bottom:clamp(8px,3vh,32px)}
+.hero__brand{width:min(320px,80%);height:auto;margin-bottom:auto;margin-top:clamp(8px,4vh,40px)}
+.hero__lead{font-size:var(--t-lead);line-height:1.5;color:var(--muted);max-width:30ch}
+.hero__lead strong{color:var(--ink);font-weight:500}
+.hero__pics{grid-column:6/span 7;display:grid;grid-template-columns:3fr 2fr;gap:var(--gutter);min-height:0}
+.hero__pics .ph{height:100%}
+.hero__pics .ph:last-child{height:72%;align-self:end}
+/* sections */
+.section{min-height:calc(100svh - var(--nav));padding-block:clamp(56px,9vh,88px);display:flex;flex-direction:column}
+.section--2{min-height:calc(2*(100svh - var(--nav)))}
+.alt{background:var(--wine);color:var(--on-wine)}
+.alt .head p,.alt .trio p{color:var(--on-wine-muted)}
+.alt :focus-visible{outline-color:var(--on-wine)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:clamp(32px,6vh,56px)}
+.head p{max-width:440px;color:var(--muted);font-size:18px;line-height:1.55}
+.head__side{display:flex;flex-direction:column;align-items:flex-end;gap:12px;text-align:end}
+.label{font:600 13px/1.2 var(--font-text);letter-spacing:.06em;color:var(--wine)}
+
+/* photo frames */
+.ph{display:block;margin:0;overflow:hidden;background:var(--surface);position:relative}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+a:hover .ph img,a.ph:hover img{transform:scale(1.03)}
+a.card{text-decoration:none;display:block;transition:transform .35s var(--ease)}
+a.card:hover{transform:translateY(-2px)}
+
+/* visit */
+.type-moment{font:500 clamp(48px,7.4vw,108px)/1.02 var(--font-display);letter-spacing:-.03em;margin:18px 0 clamp(32px,5vh,48px);color:var(--wine)}
+.type-moment a{text-decoration:none;background:linear-gradient(currentColor,currentColor) no-repeat 100% 100%/0 4px;transition:background-size .5s var(--ease)}
+.type-moment a:hover{background-size:100% 4px}
+.visit{grid-column:1/span 6;background:var(--surface);padding:clamp(28px,3.4vw,48px);display:flex;flex-direction:column;gap:28px}
+.visit__top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid var(--line);padding-bottom:20px}
+.status{display:inline-flex;align-items:center;gap:10px;font:500 20px/1.3 var(--font-display);color:var(--wine)}
+.status i{width:10px;height:10px;border-radius:50%;background:var(--wine);box-shadow:0 0 0 0 rgba(113,45,45,.5);animation:ping 2.8s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(113,45,45,.45)}70%,100%{box-shadow:0 0 0 12px rgba(113,45,45,0)}}
+.visit__cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.visit address{font-style:normal;font-size:20px;line-height:1.5}
+.visit dl{margin:0;display:grid;gap:4px}
+.visit dt{font:600 13px/1.4 var(--font-text);letter-spacing:.06em;color:var(--wine);margin-top:10px}
+.visit dt:first-child{margin-top:0}
+.visit dd{margin:0;font-size:17px;line-height:1.55}
+.visit-photo{grid-column:7/span 6;aspect-ratio:4/3}
+
+
+/* about trio */
+.trio{display:grid;grid-template-columns:5fr 4fr 3fr;gap:var(--gutter);align-items:start}
+.trio .ph{aspect-ratio:5/4}
+.trio .card:nth-child(2) .ph{aspect-ratio:1/1}
+.trio .card:nth-child(3) .ph{aspect-ratio:4/3}
+.trio h3{margin:20px 0 8px}
+.trio p{color:var(--muted);font-size:17px;line-height:1.6;max-width:36ch}
+
+/* evenings */
+.bleed{height:clamp(300px,66vh,640px);margin-block:0 var(--gutter)}
+.bleed img{object-position:50% 58%}
+.develop img{filter:grayscale(1) sepia(.25) brightness(1.08) contrast(.92);transition:filter 2.2s var(--ease),transform .7s var(--ease)}
+.develop.is-on img{filter:none}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gutter)}
+.strip .ph{aspect-ratio:4/5}
+.next{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gutter);margin-top:auto;padding-top:clamp(40px,7vh,72px);align-items:end}
+.next__date{grid-column:1/span 6;font:500 clamp(28px,3vw,40px)/1.15 var(--font-display)}
+.next__date small{display:block;font:600 13px/1.4 var(--font-text);letter-spacing:.06em;color:var(--wine);margin-bottom:10px}
+.next__txt{grid-column:7/span 6;display:flex;flex-direction:column;gap:16px;align-items:flex-start;color:var(--muted);font-size:18px}
+
+/* job band */
+.band{background:var(--wine);color:var(--on-wine);position:relative;overflow:hidden}
+.band::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.14;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cpath d='M0 0L180 180M180 0L0 180' stroke='%23fdf5e4' stroke-width='3' fill='none'/%3E%3C/svg%3E");background-size:180px 180px}
+.band .wrap{position:relative}
+.band .grid{align-items:stretch;flex:1}
+.job{grid-column:1/span 6;display:flex;flex-direction:column;gap:24px;align-self:center}
+.job .label{color:var(--on-wine-muted)}
+.job h2{font-size:clamp(40px,4.6vw,68px);line-height:1.02}
+.job__lead{font:500 clamp(20px,1.8vw,24px)/1.4 var(--font-display)}
+.job ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.job li{border-bottom:1px solid rgba(253,245,228,.28);padding:12px 0;font-size:17px}
+.job p{color:var(--on-wine-muted);font-size:17px;max-width:52ch}
+.job__act{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+.job__mail{color:var(--on-wine-muted);font-size:15px}
+.job-photo{grid-column:8/span 5;aspect-ratio:4/5;align-self:center}
+.job-photo img{object-position:50% 70%}
+
+/* footer */
+.footer{padding-block:clamp(56px,9vh,96px) 32px;border-top:1px solid var(--line)}
+.footer__grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gutter)}
+.footer__col{grid-column:span 4;display:flex;flex-direction:column;gap:10px;font-size:17px}
+.footer__col h3{font:600 13px/1.4 var(--font-text);letter-spacing:.06em;color:var(--wine);margin-bottom:4px}
+.footer__col address{font-style:normal;font-size:22px;line-height:1.4;font-family:var(--font-display)}
+.footer__col a{align-self:flex-start;padding-block:6px}
+.footer__name{margin-top:clamp(56px,10vh,104px)}
+.footer__name img{width:100%;max-height:12vw;height:auto;object-fit:contain;object-position:right center}
+.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:32px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+
+/* phone action bar */
+.actionbar{display:none}
+
+/* entrance */
+[data-enter] .e{opacity:0;transform:translateY(18px);animation:rise .9s var(--ease) forwards}
+[data-enter] .e2{animation-delay:.12s}[data-enter] .e3{animation-delay:.24s}
+[data-enter] .hero__pics img{transform:scale(1.05);animation:settle 1.6s var(--ease) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes settle{to{transform:scale(1)}}
+
+/* tablet */
+@media (max-width:1023px){
+  .nav__links,.nav__cta{display:none}
+  .nav__toggle{display:inline-flex}
+  .menu{position:fixed;inset:var(--nav) 0 0 0;background:var(--bg);z-index:49;padding:32px var(--pad);flex-direction:column;gap:4px}
+  .menu.is-open{display:flex}
+  .menu a{font:500 32px/1.2 var(--font-display);text-decoration:none;padding:14px 0;border-bottom:1px solid var(--line)}
+  .menu a.btn{margin-top:28px;font:500 18px/1 var(--font-text);border-bottom:0;padding:16px 26px}
+  .hero{height:auto;min-height:0}
+  .hero__text{grid-column:1/-1;order:2;padding-bottom:0}
+  .hero__brand{display:none}
+  .hero__pics{grid-column:1/-1;order:1;height:min(56svh,520px)}
+  .visit{grid-column:1/-1}
+  .visit-photo{grid-column:1/-1;aspect-ratio:16/9}
+  .trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .trio .card .ph{aspect-ratio:4/5!important}
+  .job{grid-column:1/span 7}
+  .job-photo{grid-column:8/span 5}
+  .footer__col{grid-column:span 6}
+}
+/* phone */
+@media (max-width:767px){
+  :root{--nav:64px;--gutter:16px}
+  body{font-size:16px}
+  .nav__logo img{height:26px}
+  .hero__pics{height:46svh}
+  .hero__text .btn{width:100%}
+  .section{min-height:0}
+  .head{flex-direction:column;align-items:flex-start;gap:14px}
+  .head__side{align-items:flex-start;text-align:start}
+  .type-moment{font-size:clamp(44px,13vw,64px)}
+  .visit__cols{grid-template-columns:1fr}
+  .visit-photo{aspect-ratio:4/5}
+  .trio{grid-template-columns:1fr 1fr;gap:28px 16px}
+  .trio .card:first-child{grid-column:1/-1}
+  .trio .card:first-child .ph{aspect-ratio:4/5!important}
+  .trio .card:not(:first-child) .ph{aspect-ratio:1/1!important}
+  .trio h3{font-size:20px;margin-top:14px}
+  .trio p{font-size:16px}
+  .bleed{height:auto;aspect-ratio:4/5;margin-inline:calc(-1*var(--pad))}
+  .strip{grid-template-columns:1fr 1fr}
+  .next__date,.next__txt{grid-column:1/-1}
+  .next__txt .btn{width:100%}
+  .job,.job-photo{grid-column:1/-1}
+  .job ul{grid-template-columns:1fr}
+  .job__act .btn{width:100%}
+  .job-photo{aspect-ratio:4/5}
+  .footer__col{grid-column:1/-1}
+  .footer{padding-bottom:104px}
+  .actionbar{display:flex;position:fixed;inset-inline:0;bottom:0;z-index:40;gap:10px;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s var(--ease)}
+  .actionbar.is-on{transform:none}
+  .actionbar .btn{flex:1;padding-inline:12px;font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  [data-enter] .e{opacity:1;transform:none}
+  [data-enter] .hero__pics img{transform:none}
+  .develop img{filter:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="nav__logo" href="#top" aria-label="קפה מונה, לראש העמוד"><img src="brand/logo.svg" alt="מונה" width="118" height="30"></a>
+    <nav class="nav__links" aria-label="ראשי">
+      <a class="link" href="#about">הקפה</a>
+      <a class="link" href="#evenings">אירועים ומסיבות</a>
+      <a class="link" href="#jobs">דרושים</a>
+    </nav>
+    <a class="btn nav__cta" href="#visit">איך מגיעים</a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="פתיחת תפריט">
+      <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 7h16M3 15h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+<nav class="menu" id="menu" aria-label="תפריט">
+  <a href="#about">הקפה</a>
+  <a href="#evenings">אירועים ומסיבות</a>
+  <a href="#jobs">דרושים</a>
+  <a class="btn" href="#visit">איך מגיעים</a>
+</nav>
+
+<main id="main">
+  <section class="hero" id="top" data-enter aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="hero__text">
+          <h1 id="hero-h" class="e">קפה מונה, בית קפה בלב קריית שמונה</h1>
+          <p class="hero__lead e e2"><strong>קפה, בר ומוזיקה טובה.</strong> נפתחים בקרוב בכיכר חרמון.</p>
+          <div class="e e3"><a class="btn" href="#visit" data-hero-cta>איך מגיעים</a></div>
+        </div>
+        <div class="hero__pics">
+          <figure class="ph"><img src="img/bar-800.jpg" srcset="img/bar-800.jpg 800w, img/bar-1600.jpg 1350w" sizes="(max-width:1023px) 60vw, 480px" alt="דלפק הבר של קפה מונה, עם הלוגו על חזית העץ" fetchpriority="high" width="1350" height="1800" style="object-position:50% 70%"></figure>
+          <figure class="ph"><img src="img/pour-800.jpg" srcset="img/pour-800.jpg 800w, img/pour-1600.jpg 1012w" sizes="(max-width:1023px) 40vw, 320px" alt="מאחורי הבר של מונה, מוזגים מהברז" width="1012" height="1800" style="object-position:50% 35%"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <h2 id="visit-h">איך מגיעים</h2>
+      <p class="type-moment"><a href="https://maps.app.goo.gl/vw8Pf4mf3EqG2vMKA" target="_blank" rel="noopener">קריית שמונה</a></p>
+      <div class="grid">
+        <div class="visit">
+          <div class="visit__top">
+            <span class="status"><i aria-hidden="true"></i>נפתחים בקרוב</span>
+          </div>
+          <div class="visit__cols">
+            <div>
+              <address>כיכר חרמון<br>קריית שמונה</address>
+              <p style="margin-top:14px"><a class="arrow link link--rest" href="https://maps.app.goo.gl/vw8Pf4mf3EqG2vMKA" target="_blank" rel="noopener">הדרך לכיכר<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M12 7H2M6 3 2 7l4 4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+            </div>
+            <dl>
+              <dt>שעות פתיחה</dt>
+              <dd>יתפרסמו כאן לקראת הפתיחה.</dd>
+              <dt>עד אז</dt>
+              <dd data-until="2027-02-18">פוגשים אותנו באירוע הבא, שוק איכרים בכיכר חרמון, ביום רביעי 17.2.</dd>
+              <dd data-from="2027-02-18" hidden>פוגשים אותנו באירועים.</dd>
+            </dl>
+          </div>
+        </div>
+        <figure class="ph visit-photo"><img src="img/lounge-800.jpg" srcset="img/lounge-800.jpg 800w, img/lounge-1600.jpg 1350w" sizes="(max-width:1023px) 100vw, 588px" alt="החלל של מונה מבפנים, עם השלט וכריות ישיבה" loading="lazy" width="1350" height="1800" style="object-position:50% 38%"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="about-h">מה יש בקפה מונה</h2>
+        <p>בית קפה קהילתי. מקום לשבת בו בלי למהר, לשמוע מוזיקה טובה, לעבוד, לדבר ולפגוש אנשים מהעיר.</p>
+      </div>
+      <div class="trio">
+        <a class="card" href="#visit">
+          <figure class="ph"><img src="img/counter-800.jpg" srcset="img/counter-800.jpg 800w, img/counter-1080.jpg 1080w" sizes="(max-width:767px) 100vw, 486px" alt="חברים ליד הדלפק של מונה" loading="lazy" width="1080" height="900"></figure>
+          <h3>קפה ובר</h3>
+          <p>קפה, שתייה ובר. פינה לשבת בה לבד, עם חברים או עם הלפטופ.</p>
+        </a>
+        <a class="card" href="#visit">
+          <figure class="ph"><img src="img/friends-800.jpg" srcset="img/friends-800.jpg 800w, img/friends-1080.jpg 1080w" sizes="(max-width:767px) 50vw, 384px" alt="חברים צוחקים יחד בערב" loading="lazy" width="1080" height="900"></figure>
+          <h3>מקום להיפגש</h3>
+          <p>ערב קהילה שבועי, לוותיקים ולחדשים בעיר.</p>
+        </a>
+        <a class="card" href="#evenings">
+          <figure class="ph"><img src="img/band-800.jpg" srcset="img/band-800.jpg 800w, img/band-1080.jpg 1080w" sizes="(max-width:767px) 50vw, 282px" alt="להקה מנגנת בערב, תחת שרשרת נורות" loading="lazy" width="1080" height="900"></figure>
+          <h3>מוזיקה</h3>
+          <p>הופעות חיות של מוזיקאים מקריית שמונה ומהגליל.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--2" id="evenings" aria-labelledby="eve-h">
+    <div class="wrap" style="flex:1;display:flex;flex-direction:column">
+      <div class="head">
+        <h2 id="eve-h">אירועים ומסיבות</h2>
+        <div class="head__side">
+          <p>הופעות חיות, מסיבות וערבי קהילה, במונה ובכיכר שליד.</p>
+          <a class="arrow link" href="https://kikarhermon.com" target="_blank" rel="noopener">לוח האירועים<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M12 7H2M6 3 2 7l4 4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+      <a class="ph bleed develop" data-moment="picture-develops" href="https://kikarhermon.com" target="_blank" rel="noopener" aria-label="לוח האירועים">
+        <img src="img/square-blue-1080.jpg" srcset="img/square-blue-800.jpg 800w, img/square-blue-1080.jpg 1080w" sizes="100vw" alt="ערב בכיכר שליד מונה, שולחנות מלאים תחת שרשראות אור" loading="lazy" width="1080" height="900">
+      </a>
+      <div class="strip">
+        <figure class="ph"><img src="img/beers-800.jpg" srcset="img/beers-800.jpg 800w, img/beers-1080.jpg 1080w" sizes="(max-width:767px) 50vw, 282px" alt="זוג עם בירות ביד, מחייכים מול הבמה" loading="lazy" width="1080" height="900"></figure>
+        <figure class="ph"><img src="img/chamin-800.jpg" srcset="img/chamin-800.jpg 800w, img/chamin-1600.jpg 1350w" sizes="(max-width:767px) 50vw, 282px" alt="סיר חמין גדול על הדלפק" loading="lazy" width="1350" height="1800" style="object-position:50% 70%"></figure>
+        <figure class="ph"><img src="img/smiles-800.jpg" srcset="img/smiles-800.jpg 800w, img/smiles-1080.jpg 1080w" sizes="(max-width:767px) 50vw, 282px" alt="שתי נשים צוחקות עם כוס ביד" loading="lazy" width="1080" height="900"></figure>
+        <figure class="ph"><img src="img/dance-800.jpg" srcset="img/dance-800.jpg 800w, img/dance-1600.jpg 1600w" sizes="(max-width:767px) 50vw, 282px" alt="רוקדים במסיבה בערב" loading="lazy" width="1600" height="1067"></figure>
+      </div>
+      <div class="next">
+        <p class="next__date"><small>האירוע הבא</small><span data-until="2027-02-18">יום רביעי, 17 בפברואר</span><span data-from="2027-02-18" hidden>התאריך יתפרסם בקרוב</span></p>
+        <div class="next__txt">
+          <p data-until="2027-02-18">שוק איכרים אצלנו בכיכר חרמון. עוד הופעות, בר מפנק ואוכל טוב. פרטים בהמשך.</p>
+          <p data-from="2027-02-18" hidden>האירועים הבאים מתפרסמים בלוח האירועים.</p>
+          <a class="btn btn--ghost" href="https://kikarhermon.com" target="_blank" rel="noopener">לפרטים בלוח האירועים</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="jobs" aria-labelledby="job-h">
+    <div class="wrap" style="flex:1;display:flex">
+      <div class="grid" style="width:100%">
+        <div class="job">
+          <span class="label">דרוש/ה · משרה מלאה</span>
+          <h2 id="job-h">מנהל/ת מפעיל/ה לקפה מונה</h2>
+          <p class="job__lead">בשלב הראשון מפעילים את המקום לבד.</p>
+          <ul>
+            <li>בר וקפה</li>
+            <li>פתיחה וסגירה</li>
+            <li>מלאי והזמנות</li>
+            <li>ערב קהילה שבועי</li>
+          </ul>
+          <p>מחפשים מישהו או מישהי עם ניסיון בבית קפה, שיודעים לעבוד באופן עצמאי ולקחת אחריות על המקום מהפתיחה ועד הסגירה.</p>
+          <div class="job__act">
+            <a class="btn btn--inv" href="mailto:jobs@north-il.center?subject=%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%95%D7%AA%20%D7%9C%D7%9E%D7%A9%D7%A8%D7%AA%20%D7%9E%D7%A0%D7%94%D7%9C%2F%D7%AA%20%D7%9E%D7%A4%D7%A2%D7%99%D7%9C%2F%D7%94%20-%20%D7%9E%D7%95%D7%A0%D7%94">שליחת קורות חיים</a>
+            <span class="job__mail">jobs@north-il.center</span>
+          </div>
+        </div>
+        <figure class="ph job-photo"><img src="img/lounge2-800.jpg" srcset="img/lounge2-800.jpg 800w, img/lounge2-1600.jpg 1350w" sizes="(max-width:767px) 100vw, 486px" alt="החלל של מונה, עם כריות ישיבה ופינות לשבת" loading="lazy" width="1012" height="1800"></figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" aria-labelledby="foot-h">
+  <div class="wrap">
+    <h2 id="foot-h" class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">מונה, פרטים</h2>
+    <div class="footer__grid">
+      <div class="footer__col">
+        <h3>איפה</h3>
+        <address>כיכר חרמון, קריית שמונה</address>
+        <a class="link link--rest" href="https://maps.app.goo.gl/vw8Pf4mf3EqG2vMKA" target="_blank" rel="noopener">פתיחה במפות</a>
+      </div>
+      <div class="footer__col">
+        <h3>מי אנחנו</h3>
+        <p>קפה מונה מופעל על ידי עמותת מרכזה צפון - קריית שמונה.</p>
+      </div>
+      <div class="footer__col">
+        <h3>קישורים</h3>
+        <a class="link link--rest" href="#evenings">אירועים ומסיבות</a>
+        <a class="link link--rest" href="#jobs">דרושים: מנהל/ת מפעיל/ה</a>
+      </div>
+    </div>
+    <div class="footer__name"><img src="brand/logo-tag.svg" alt="מונה: קפה, מוזיקה, קהילה" width="1200" height="375" loading="lazy"></div>
+    <div class="legal">
+      <span>© 2026 קפה מונה · עמותת מרכזה צפון - קריית שמונה</span>
+      <span>צילומים: אירועי מונה והכיכר</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="פעולות מהירות">
+  <a class="btn btn--ghost" href="https://maps.app.goo.gl/vw8Pf4mf3EqG2vMKA" target="_blank" rel="noopener">הדרך לכיכר</a>
+  <a class="btn" href="#evenings">אירועים</a>
+</nav>
+
+<script>
+(function(){
+  // date-bound copy: swap after the event passes
+  var now=new Date();
+  document.querySelectorAll('[data-until]').forEach(function(el){ if(now>=new Date(el.dataset.until+'T00:00:00+02:00')) el.hidden=true; });
+  document.querySelectorAll('[data-from]').forEach(function(el){ if(now>=new Date(el.dataset.from+'T00:00:00+02:00')) el.hidden=false; });
+
+  // menu
+  var t=document.querySelector('.nav__toggle'), m=document.getElementById('menu');
+  function setMenu(open){ m.classList.toggle('is-open',open); t.setAttribute('aria-expanded',open); t.setAttribute('aria-label',open?'סגירת תפריט':'פתיחת תפריט'); document.body.style.overflow=open?'hidden':''; }
+  t.addEventListener('click',function(){ setMenu(!m.classList.contains('is-open')); });
+  m.addEventListener('click',function(e){ if(e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') setMenu(false); });
+
+  if(!('IntersectionObserver' in window)){ document.querySelectorAll('.develop').forEach(function(el){el.classList.add('is-on')}); return; }
+  // the one moment: the evening photo develops into colour once
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('is-on'); io.unobserve(e.target);} }); },{threshold:.45});
+  document.querySelectorAll('.develop').forEach(function(el){ io.observe(el); });
+
+  // phone bar: only after the hero button has left the screen, never over the job band's button
+  var bar=document.querySelector('.actionbar'), cta=document.querySelector('[data-hero-cta]'), jobs=document.getElementById('jobs'), ctaGone=false, jobsIn=false;
+  function upd(){ bar.classList.toggle('is-on', ctaGone && !jobsIn); }
+  new IntersectionObserver(function(es){ ctaGone=!es[0].isIntersecting; upd(); }).observe(cta);
+  new IntersectionObserver(function(es){ jobsIn=es[0].isIntersecting; upd(); },{threshold:.3}).observe(jobs);
+})();
+</script>
+</body>
+</html>
